@@ -5,11 +5,9 @@ from PIL import Image, ImageDraw, ImageFont
 from aiogram import Bot, Dispatcher, types, F
 from aiogram.filters import Command
 
-# =====================================================================
-# 🔑 SOZLAMALAR
-API_TOKEN = '8673986496:AAHdg849zdkAxtvEkhDghXX-CevKmZBlhg8'
-OWNER_ID = 8438398134  # <--- FAQAT SHU YERGA O'ZINGIZNING TELEGRAM ID RAQAMINGIZNI YOZING
-# =====================================================================
+import os
+API_TOKEN = os.getenv("BOT_TOKEN")
+OWNER_ID = int(os.getenv("OWNER_ID"))
 
 bot = Bot(token=API_TOKEN)
 dp = Dispatcher()
